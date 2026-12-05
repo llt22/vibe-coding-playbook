@@ -51,7 +51,10 @@
 |------|------|
 | [skill-management](skills/skill-management/SKILL.md) | 统一维护 `~/skills` 正本及各 AI 工具的符号链接 |
 | [workflow-learning](skills/workflow-learning/SKILL.md) | 从已验证任务中识别可复用流程并提议沉淀 Skill |
-| [paseo-tidy](skills/paseo-tidy/SKILL.md) | 整理 Paseo 会话：按主线改名、归档、合并及分工作区，附摘要与移动脚本 |
+| [paseo-commander](skills/paseo-commander/SKILL.md) | 以指挥者身份通过 Paseo 派发任务、跟进、验收，自己不写代码不做排查 |
+| [paseo-tidy](skills/paseo-tidy/SKILL.md) | 整理 Paseo 会话：同步子会话结论给主会话，归档已收口会话，附摘要与移动脚本 |
+| [agent-desktop](skills/agent-desktop/SKILL.md) | 用 `agent-desktop` CLI 基于系统可访问性树操作桌面 GUI（不注册 MCP） |
+| [im-desktop](skills/im-desktop/SKILL.md) | 微信与飞书 macOS 桌面端会话读取、文件下载与消息发送脚本 |
 | [human-writing](skills/human-writing/SKILL.md) | 中文说人话写作、去 AI 味与翻译腔，包含静态检查脚本和回归评测 |
 
 所有 Skill 采用标准 `<skill-name>/SKILL.md` 结构。安装和注册时先阅读
