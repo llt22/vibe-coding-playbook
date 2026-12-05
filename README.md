@@ -53,7 +53,7 @@
 | [workflow-learning](skills/workflow-learning/SKILL.md) | 从已验证任务中识别可复用流程并提议沉淀 Skill |
 | [paseo-commander](skills/paseo-commander/SKILL.md) | 以指挥者身份通过 Paseo 派发任务、跟进、验收，自己不写代码不做排查 |
 | [paseo-tidy](skills/paseo-tidy/SKILL.md) | 整理 Paseo 会话：同步子会话结论给主会话，归档已收口会话，附摘要与移动脚本 |
-| [agent-desktop](skills/agent-desktop/SKILL.md) | 用 `agent-desktop` CLI 基于系统可访问性树操作桌面 GUI（不注册 MCP） |
+| [agent-desktop](https://github.com/vercel-labs/agent-desktop) | Vercel 开源的桌面 GUI 自动化 CLI + Skill（走系统可访问性树，非本仓库自建，`im-desktop` 依赖它） |
 | [im-desktop](skills/im-desktop/SKILL.md) | 微信与飞书 macOS 桌面端会话读取、文件下载与消息发送脚本 |
 | [human-writing](skills/human-writing/SKILL.md) | 中文说人话写作、去 AI 味与翻译腔，包含静态检查脚本和回归评测 |
 

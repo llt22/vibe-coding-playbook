@@ -5,7 +5,7 @@ description: 微信（com.tencent.xinWeChat）和飞书（com.electron.lark）ma
 
 # im-desktop（微信 / 飞书桌面端读与发）
 
-所有微信/飞书桌面端高频操作已封装进 `scripts/im_cli.py`，**优先直接调用脚本**，不要从零拼 `agent-desktop` 命令试错。
+所有微信/飞书桌面端高频操作已封装进 `scripts/im_cli.py`（底层依赖开源 CLI [agent-desktop](https://github.com/vercel-labs/agent-desktop)，需先 `npm install -g agent-desktop`），**优先直接调用脚本**，不要从零拼 `agent-desktop` 命令试错。
 
 ```bash
 CLI="python3 ~/skills/im-desktop/scripts/im_cli.py"
